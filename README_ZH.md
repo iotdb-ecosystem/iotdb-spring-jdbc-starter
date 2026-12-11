@@ -34,3 +34,7 @@ mvn test
 ```
 
 测试使用轻量 JDBC 驱动，无需启动服务端。
+
+## 上游来源
+
+本项目是 [`sudo168/taos-datasource-springboot-starter`](https://github.com/sudo168/taos-datasource-springboot-starter) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的数据管道集成。上游仓未声明可复用的开源协议，因此本项目是面向 Apache IoTDB 独立编写的实现，仅参考上游的功能范围与行为，不含上游代码。

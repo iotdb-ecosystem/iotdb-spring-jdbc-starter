@@ -34,3 +34,7 @@ mvn test
 ```
 
 Tests register a lightweight JDBC driver and do not require a running server.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`sudo168/taos-datasource-springboot-starter`](https://github.com/sudo168/taos-datasource-springboot-starter), a TDengine connector integration. The upstream repository publishes no reusable license, so this is an independent implementation written for Apache IoTDB and referenced for scope and behaviour only; no upstream code is included.
